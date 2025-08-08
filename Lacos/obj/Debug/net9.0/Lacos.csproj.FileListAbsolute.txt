@@ -1,0 +1,14 @@
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/bin/Debug/net9.0/Lacos
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/bin/Debug/net9.0/Lacos.deps.json
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/bin/Debug/net9.0/Lacos.runtimeconfig.json
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/bin/Debug/net9.0/Lacos.dll
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/bin/Debug/net9.0/Lacos.pdb
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.AssemblyInfoInputs.cache
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.AssemblyInfo.cs
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.csproj.CoreCompileInputs.cache
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.dll
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/refint/Lacos.dll
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.pdb
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.genruntimeconfig.cache
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/ref/Lacos.dll
