@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lacos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c40f91c23bec6fb3e95d7e3ca5557c38d0a1590")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lacos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lacos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

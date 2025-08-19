@@ -18,11 +18,14 @@ class Program
         //BreakFor.main();
         //Break_LimiteMultiplicacao.main();
         //BreakComGoto.main();
-        ContinueWhile.main();
-        ContinueDoWhile.main();
-        ContinueFor.main();
-        BreakXContinue.main();
-        ContinueComGoto.main();
+        // ContinueWhile.main();
+        // ContinueDoWhile.main();
+        // ContinueFor.main();
+        // BreakXContinue.main();
+        // ContinueComGoto.main();
+        RaizQuadrada.main();
+        Aleatorio.main();
+
         
     }
 }

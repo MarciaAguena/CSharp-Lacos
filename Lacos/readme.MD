@@ -166,20 +166,6 @@ e diga se na sua opinião o código ficou melhor, pior ou tanto faz.
 - Evite abusar do break, pois pode tornar o código menos legível. 
   Em alguns casos, usar um return dentro de um método pode ser uma alternativa melhor.
 
-![barraRoxa.png](figuras/barraRoxa.png)
-
-
-## `goto`
-- o `goto` é uma espécie de `break` mas que desvia um pedaço do programa;
-- É um resquício de uma época em que os programas não eram estruturados e sim baseados em linhas de execução;
-- Pode ser utilizado quando temos laços aninhados e desejamos sair do laço mais externo.
-- Teste os exemplos: 
-    - [BreakComRotulo.cs](src/BreakComRotulo.cs).
-    - [ContinueComRotulo.cs](src/ContinueComRotulo.cs).
-
-#### Boas Práticas:
-- Se houver outra organização que possa evitá-lo de uma forma limpa, evite.
-- Não utilize fora dessa situação.
 
 ![barraRoxa.png](figuras/barraRoxa.png)
 
@@ -202,6 +188,23 @@ e diga se na sua opinião o código ficou melhor, pior ou tanto faz.
   - [ContinueComRotulo.cs](src/ContinueComRotulo.cs);
   - [BreakXContinue.cs](src/BreakXContinue.cs).
   
+![barraRoxa.png](figuras/barraRoxa.png)
+
+
+## `goto`
+- o `goto` é uma espécie de `break` mas que desvia um pedaço do programa;
+- É um resquício de uma época em que os programas não eram estruturados e sim baseados em linhas de execução;
+- Pode ser utilizado quando temos laços aninhados e desejamos sair do laço mais externo.
+- Teste os exemplos: 
+    - [BreakComRotulo.cs](src/BreakComRotulo.cs).
+    - [ContinueComRotulo.cs](src/ContinueComRotulo.cs).
+
+#### Boas Práticas:
+- Se houver outra organização que possa evitá-lo de uma forma limpa, evite.
+- Não utilize fora dessa situação.
+
+![barraRoxa.png](figuras/barraRoxa.png)
+
 ## Exercícios Gerais
 
 1 - Faça um programa que peça uma senha para o usuário e só pare quando for a senha correta ("abcd1234").
@@ -217,7 +220,7 @@ e diga se na sua opinião o código ficou melhor, pior ou tanto faz.
 3 - Faça um programa que sorteie um número entre 1 e 10 e leia respostas do usuário até que ele 
     acerte o número sorteado. A cada resposta, o programa deve dizer se o número sorteado é menor,
     maior ou igual ao digitado.
-- Olhe o programa [Aleatorio.java](src/Aleatorio.java) para ver como sortear um número inteiro em java.
+- Olhe o programa [Aleatorio.cs](src/Aleatorio.cs) para ver como sortear um número inteiro em java.
 
 4 - Faça um programa que leia um valor (entre 1 e 50) e desenhe um quadrado com o triângulo superior de `-`
     e o triângulo inferior de `|`. Exemplo com valor = 5:
@@ -236,7 +239,7 @@ e diga se na sua opinião o código ficou melhor, pior ou tanto faz.
 - Faça um laço que comece em 2 e vá até a raiz quadrada (arredondada para cima) do número lido.
 - Se encontrar algum desses valores (2..raiz) que divida o número lido, então ele não é primo.
 - Se não houver valor que o divida, então ele é primo.
-- Olhe o programa [RaizQuadrada.java](src/RaizQuadrada.java) para ver como calcular a raiz quadrada de um número
+- Olhe o programa [RaizQuadrada.cs](src/RaizQuadrada.cs) para ver como calcular a raiz quadrada de um número
   e arredondá-la para cima.
 
 

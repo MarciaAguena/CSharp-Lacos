@@ -12,3 +12,4 @@
 /Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.pdb
 /Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.genruntimeconfig.cache
 /Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/ref/Lacos.dll
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Lacos/Lacos/obj/Debug/net9.0/Lacos.sourcelink.json
